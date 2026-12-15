@@ -2,3 +2,9 @@
 .ipynb_checkpoints
 data
 data/*
+vector_store
+vector_store/*
+*.sqlite3
+*.pdf
+*.txt
+*.csv
