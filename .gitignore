@@ -8,4 +8,5 @@ vector_store/*
 *.pdf
 *.txt
 *.csv
+*.pyc
 __pycache__
